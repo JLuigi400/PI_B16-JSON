@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio de Usuarios JSON</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light p-4">
+
+    <div class="container shadow p-4 mb-5 bg-white rounded">
+        <h1 class="text-center text-primary mb-4">Lista de Usuarios (Desde la Nube)</h1>
+        
+        <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Usuario</th>
+                        <th>Correo</th>
+                        <th>Dirección</th>
+                        <th>Geo (Lat, Lon)</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-usuarios">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        // ⚠️ IMPORTANTE: Reemplaza esta URL con la ruta exacta de tu JSON en Awardspace
+        const urlNube = 'datos.json';
+        
+        // Petición fetch al servidor
+        fetch(urlNube)
+            .then(respuesta => respuesta.json())
+            .then(datos => {
+                const cuerpoTabla = document.getElementById('tabla-usuarios');
+                
+                // Recorre los 20 registros y crea las filas de la tabla
+                datos.forEach(usuario => {
+                    const fila = document.createElement('tr');
+                    fila.innerHTML = `
+                        <td><strong>${usuario.id}</strong></td>
+                        <td>${usuario.nombre}</td>
+                        <td>@${usuario.usuario}</td>
+                        <td><a href="mailto:${usuario.correo}">${usuario.correo}</a></td>
+                        <td>${usuario.direccion.calle}, Col. ${usuario.direccion.colonia}, CP ${usuario.direccion.cp}</td>
+                        <td><span class="badge bg-secondary">${usuario.direccion.geo.latitud}, ${usuario.direccion.geo.longitud}</span></td>
+                    `;
+                    cuerpoTabla.appendChild(fila);
+                });
+            })
+            .catch(error => {
+                console.error("Hubo un problema con la petición Fetch:", error);
+                document.getElementById('tabla-usuarios').innerHTML = `<tr><td colspan="6" class="text-center text-danger">Error al cargar los datos. Verifica la URL de Awardspace.</td></tr>`;
+            });
+    </script>
+</body>
+</html>

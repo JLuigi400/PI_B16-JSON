@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lectura en Consola</title>
+</head>
+<body>
+    <h2>Proyecto Consola</h2>
+    <p>Presiona F12 o haz clic derecho -> Inspeccionar y ve a la pestaña "Consola" para ver los datos del JSON.</p>
+
+    <script>
+        // Llama al archivo JSON local
+        fetch('datos.json')
+            .then(respuesta => respuesta.json())
+            .then(datos => {
+                console.log("¡Datos cargados exitosamente!");
+                console.log(datos); // Imprime los 20 registros
+            })
+            .catch(error => console.error("Error al cargar el JSON:", error));
+    </script>
+</body>
+</html>

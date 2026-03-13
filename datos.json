@@ -1,0 +1,302 @@
+[
+    {
+        "id": 1,
+        "nombre": "Ana López",
+        "usuario": "alopez",
+        "correo": "ana@ejemplo.com",
+        "direccion": {
+            "calle": "Av. Reforma 12",
+            "colonia": "Centro",
+            "cp": "32000",
+            "geo": {
+                "latitud": "31.7333",
+                "longitud": "-106.4833"
+            }
+        }
+    },
+    {
+        "id": 2,
+        "nombre": "Carlos Ruiz",
+        "usuario": "cruiz",
+        "correo": "carlos@ejemplo.com",
+        "direccion": {
+            "calle": "Juárez 45",
+            "colonia": "Norte",
+            "cp": "32010",
+            "geo": {
+                "latitud": "31.7412",
+                "longitud": "-106.4901"
+            }
+        }
+    },
+    {
+        "id": 3,
+        "nombre": "María Gómez",
+        "usuario": "mgomez",
+        "correo": "maria@ejemplo.com",
+        "direccion": {
+            "calle": "Hidalgo 89",
+            "colonia": "Sur",
+            "cp": "32020",
+            "geo": {
+                "latitud": "31.7250",
+                "longitud": "-106.4700"
+            }
+        }
+    },
+    {
+        "id": 4,
+        "nombre": "Jorge Pérez",
+        "usuario": "jperez",
+        "correo": "jorge@ejemplo.com",
+        "direccion": {
+            "calle": "Madero 102",
+            "colonia": "Oeste",
+            "cp": "32030",
+            "geo": {
+                "latitud": "31.7380",
+                "longitud": "-106.5000"
+            }
+        }
+    },
+    {
+        "id": 5,
+        "nombre": "Sofía Díaz",
+        "usuario": "sdiaz",
+        "correo": "sofia@ejemplo.com",
+        "direccion": {
+            "calle": "Pino Suárez 5",
+            "colonia": "Este",
+            "cp": "32040",
+            "geo": {
+                "latitud": "31.7300",
+                "longitud": "-106.4600"
+            }
+        }
+    },
+    {
+        "id": 6,
+        "nombre": "Luis Silva",
+        "usuario": "lsilva",
+        "correo": "luis@ejemplo.com",
+        "direccion": {
+            "calle": "Allende 77",
+            "colonia": "Centro",
+            "cp": "32000",
+            "geo": {
+                "latitud": "31.7345",
+                "longitud": "-106.4850"
+            }
+        }
+    },
+    {
+        "id": 7,
+        "nombre": "Elena Torres",
+        "usuario": "etorres",
+        "correo": "elena@ejemplo.com",
+        "direccion": {
+            "calle": "Zaragoza 33",
+            "colonia": "Norte",
+            "cp": "32010",
+            "geo": {
+                "latitud": "31.7450",
+                "longitud": "-106.4950"
+            }
+        }
+    },
+    {
+        "id": 8,
+        "nombre": "Miguel Vega",
+        "usuario": "mvega",
+        "correo": "miguel@ejemplo.com",
+        "direccion": {
+            "calle": "Aldama 21",
+            "colonia": "Sur",
+            "cp": "32020",
+            "geo": {
+                "latitud": "31.7200",
+                "longitud": "-106.4750"
+            }
+        }
+    },
+    {
+        "id": 9,
+        "nombre": "Laura Ríos",
+        "usuario": "lrios",
+        "correo": "laura@ejemplo.com",
+        "direccion": {
+            "calle": "Victoria 90",
+            "colonia": "Oeste",
+            "cp": "32030",
+            "geo": {
+                "latitud": "31.7395",
+                "longitud": "-106.5050"
+            }
+        }
+    },
+    {
+        "id": 10,
+        "nombre": "Pedro Cota",
+        "usuario": "pcota",
+        "correo": "pedro@ejemplo.com",
+        "direccion": {
+            "calle": "Guerrero 14",
+            "colonia": "Este",
+            "cp": "32040",
+            "geo": {
+                "latitud": "31.7310",
+                "longitud": "-106.4550"
+            }
+        }
+    },
+    {
+        "id": 11,
+        "nombre": "Diana Cruz",
+        "usuario": "dcruz",
+        "correo": "diana@ejemplo.com",
+        "direccion": {
+            "calle": "Morelos 56",
+            "colonia": "Centro",
+            "cp": "32000",
+            "geo": {
+                "latitud": "31.7355",
+                "longitud": "-106.4820"
+            }
+        }
+    },
+    {
+        "id": 12,
+        "nombre": "Raúl Ortiz",
+        "usuario": "rortiz",
+        "correo": "raul@ejemplo.com",
+        "direccion": {
+            "calle": "Escobedo 67",
+            "colonia": "Norte",
+            "cp": "32010",
+            "geo": {
+                "latitud": "31.7420",
+                "longitud": "-106.4920"
+            }
+        }
+    },
+    {
+        "id": 13,
+        "nombre": "Carmen Luna",
+        "usuario": "cluna",
+        "correo": "carmen@ejemplo.com",
+        "direccion": {
+            "calle": "Abasolo 88",
+            "colonia": "Sur",
+            "cp": "32020",
+            "geo": {
+                "latitud": "31.7220",
+                "longitud": "-106.4720"
+            }
+        }
+    },
+    {
+        "id": 14,
+        "nombre": "Hugo Salas",
+        "usuario": "hsalas",
+        "correo": "hugo@ejemplo.com",
+        "direccion": {
+            "calle": "Rayón 39",
+            "colonia": "Oeste",
+            "cp": "32030",
+            "geo": {
+                "latitud": "31.7370",
+                "longitud": "-106.5020"
+            }
+        }
+    },
+    {
+        "id": 15,
+        "nombre": "Rosa Mora",
+        "usuario": "rmora",
+        "correo": "rosa@ejemplo.com",
+        "direccion": {
+            "calle": "Mina 11",
+            "colonia": "Este",
+            "cp": "32040",
+            "geo": {
+                "latitud": "31.7320",
+                "longitud": "-106.4580"
+            }
+        }
+    },
+    {
+        "id": 16,
+        "nombre": "Diego Soto",
+        "usuario": "dsoto",
+        "correo": "diego@ejemplo.com",
+        "direccion": {
+            "calle": "Galeana 42",
+            "colonia": "Centro",
+            "cp": "32000",
+            "geo": {
+                "latitud": "31.7360",
+                "longitud": "-106.4800"
+            }
+        }
+    },
+    {
+        "id": 17,
+        "nombre": "Sara Pinto",
+        "usuario": "spinto",
+        "correo": "sara@ejemplo.com",
+        "direccion": {
+            "calle": "Ocampo 53",
+            "colonia": "Norte",
+            "cp": "32010",
+            "geo": {
+                "latitud": "31.7430",
+                "longitud": "-106.4930"
+            }
+        }
+    },
+    {
+        "id": 18,
+        "nombre": "Omar Reyes",
+        "usuario": "oreyes",
+        "correo": "omar@ejemplo.com",
+        "direccion": {
+            "calle": "Riva Palacio 74",
+            "colonia": "Sur",
+            "cp": "32020",
+            "geo": {
+                "latitud": "31.7240",
+                "longitud": "-106.4740"
+            }
+        }
+    },
+    {
+        "id": 19,
+        "nombre": "Inés Garza",
+        "usuario": "igarza",
+        "correo": "ines@ejemplo.com",
+        "direccion": {
+            "calle": "Lerdo 85",
+            "colonia": "Oeste",
+            "cp": "32030",
+            "geo": {
+                "latitud": "31.7385",
+                "longitud": "-106.5080"
+            }
+        }
+    },
+    {
+        "id": 20,
+        "nombre": "Iván Nava",
+        "usuario": "inava",
+        "correo": "ivan@ejemplo.com",
+        "direccion": {
+            "calle": "Comonfort 96",
+            "colonia": "Este",
+            "cp": "32040",
+            "geo": {
+                "latitud": "31.7330",
+                "longitud": "-106.4520"
+            }
+        }
+    }
+]
